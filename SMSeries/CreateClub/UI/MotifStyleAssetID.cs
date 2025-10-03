@@ -1,0 +1,18 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: SMSeries.CreateClub.UI.MotifStyleAssetID
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: 9857B26A-EB70-42F8-82E8-767A38E17A11
+// Assembly location: C:\Program Files (x86)\Steam\steamapps\common\Soccer Manager 2025\sm_Data\Managed\Assembly-CSharp.dll
+
+#nullable disable
+namespace SMSeries.CreateClub.UI;
+
+public enum MotifStyleAssetID
+{
+  Star = 0,
+  Griffin = 1,
+  Lion = 2,
+  Sapling = 3,
+  Football = 4,
+  Bird = 6,
+}
